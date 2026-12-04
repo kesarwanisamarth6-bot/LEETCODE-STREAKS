@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3340-check-balanced-string](https://github.com/kesarwanisamarth6-bot/LEETCODE-STREAKS/tree/master/3340-check-balanced-string) |
 | [3675-minimum-operations-to-transform-string](https://github.com/kesarwanisamarth6-bot/LEETCODE-STREAKS/tree/master/3675-minimum-operations-to-transform-string) |
 | [3856-trim-trailing-vowels](https://github.com/kesarwanisamarth6-bot/LEETCODE-STREAKS/tree/master/3856-trim-trailing-vowels) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kesarwanisamarth6-bot/LEETCODE-STREAKS/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
 |  |
 | ------- |
@@ -323,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/kesarwanisamarth6-bot/LEETCODE-STREAKS/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/kesarwanisamarth6-bot/LEETCODE-STREAKS/tree/master/0567-permutation-in-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kesarwanisamarth6-bot/LEETCODE-STREAKS/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kesarwanisamarth6-bot/LEETCODE-STREAKS/tree/master/3884-first-matching-character-from-both-ends) |
 ## Geometry
 |  |
 | ------- |
